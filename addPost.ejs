@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<h1>My Orders</h1>
+
+<% orders.forEach(order=>{ %>
+
+<div class="card">
+
+<h2><%= order.productName %></h2>
+
+<p>₹<%= order.price %></p>
+
+<p>Status: <%= order.status %></p>
+
+</div>
+
+<% }) %>
+
+</body>
+</html>

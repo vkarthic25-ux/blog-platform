@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<h1>Online Store</h1>
+
+<div class="products">
+
+<% products.forEach(product=>{ %>
+
+<div class="card">
+
+<img src="<%= product.image %>">
+
+<h2><%= product.name %></h2>
+
+<h3>₹<%= product.price %></h3>
+
+<a href="/buy/<%= product._id %>">
+Buy Now
+</a>
+
+</div>
+
+<% }) %>
+
+</div>
+
+</body>
+</html>
